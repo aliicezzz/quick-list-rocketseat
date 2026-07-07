@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="page-header">
+      <img class="title-icon" src="./img/Vector.png" alt="Vector icon" />
+      <h1 class="page-title">quicklist</h1>
+    </header>
+
+    <section class="input-section">
+      <button type="button" class="back-button" aria-label="Voltar">
+        <img class="back-icon" src="./img/arrow-left-02-stroke-rounded.png" alt="Seta de voltar" />
+        <span>Voltar</span>
+      </button>
+      <h2 class="section-title">Compras da Semana</h2>
+      <div class="input-block">
+        <input class="item-input" type="text" placeholder="Adicione um novo item" />
+        <button type="button" class="item-button">Adicionar item</button>
+      </div>
+      <p class="input-message" aria-live="polite"></p>
+      <div class="item-list"></div>
+      <div class="delete-notification" role="status" aria-live="polite"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
